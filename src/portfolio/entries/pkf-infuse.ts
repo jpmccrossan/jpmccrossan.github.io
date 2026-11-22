@@ -14,13 +14,6 @@ export default {
     'At PKF Infuse I was the sole developer across systems, data and AI. I delivered an AI platform on Azure AI Foundry, built an NLP pipeline on a locally hosted LLM so private data stays in-house, and built an AI system with the M&A team that drafts information memoranda with a human in the loop.',
     'I also led firm-wide AI adoption: I trained colleagues on tooling and prompt engineering, ran a Copilot webinar and an AI Week, and sat with non-technical teams to decide which processes were worth rebuilding around AI.',
   ],
-  cover: {
-    src: '/images/pkf-infuse/meet-jp.jpg',
-    caption: 'Meet JP: Systems and Data Developer at PKF Infuse',
-    position: '50% 30%',
-    portrait: true,
-    ratio: '1 / 1',
-  },
   tags: ['Azure AI Foundry', 'Azure', 'RAG', 'Vector database', 'Fine-tuning', 'Custom models', 'Ollama', 'NLP', 'Python', 'Pandas', 'PostgreSQL', 'Power BI', 'Power Automate', 'Docker', 'Jenkins', 'CI/CD', 'Monitoring'],
   stats: [
     { value: 'Secure', label: 'Systems built with Microsoft authentication' },

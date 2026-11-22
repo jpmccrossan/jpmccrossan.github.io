@@ -62,7 +62,6 @@ export const about = {
       title: 'Assystem & PKF Infuse',
       years: '2025 – now',
       text: "Now a backend Python developer at Assystem, working across AI engineering, data science, full-stack apps and machine learning, on-site with clients and on internal projects. Before that, sole developer across systems, data and AI at PKF Infuse: LLM workflows, self-hosted NLP and firm-wide AI adoption.",
-      image: '/images/pkf-infuse/meet-jp.jpg',
       links: [
         { label: 'Assystem', to: '/portfolio/assystem' },
         { label: 'PKF Infuse', to: '/portfolio/pkf-infuse' },
