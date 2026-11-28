@@ -11,7 +11,7 @@ export const profile = {
   tagline: 'AI Engineering · LLMs & RAG · Python & Data',
   statement:
     'I build AI that a business can trust and actually use: LLM workflows, NLP on self-hosted models and agentic RAG, with the Python, data and cloud engineering around them.',
-  status: 'Relocating to Copenhagen',
+  status: 'Open to roles in Copenhagen',
   location: 'Derby, UK',
   email: 'jpdmccrossan@gmail.com',
   github: 'https://github.com/jpmccrossan',
@@ -45,43 +45,7 @@ export const about = {
   summary:
     'I am a backend Python developer working across AI engineering, data science, full-stack apps and machine learning, in forward-deployed roles and on internal projects.',
   availability:
-    'I am moving to Copenhagen, where I already have a place to live. With a job offer that meets the salary needed for a Danish work visa, I can start about a month later.',
-  highlight:
-    "I am marrying my Danish fiancée next year, and I already have a place to live in Copenhagen. When I am offered a job that pays the salary Denmark requires for a work visa, I can apply for the visa. It usually takes about a month, and my notice period is one month, so I could start soon after.",
-  chapters: [
-    {
-      num: '01',
-      title: 'MSc Computing, Cardiff University',
-      to: '/portfolio/cardiff-msc',
-      years: '2023 – 2024',
-      text: 'MSc Computing at Cardiff University. Dissertation: a machine learning VR kickboxing simulator in Python, TensorFlow, Unity and C#. Abstract published at MASA, and the paper published at BritCHI in November 2026.',
-      image: '/images/vr-kickboxing/headset-guard.jpg',
-    },
-    {
-      num: '02',
-      title: 'Assystem & PKF Infuse',
-      years: '2025 – now',
-      text: "Now a backend Python developer at Assystem, working across AI engineering, data science, full-stack apps and machine learning, on-site with clients and on internal projects. Before that, sole developer across systems, data and AI at PKF Infuse: LLM workflows, self-hosted NLP and firm-wide AI adoption.",
-      links: [
-        { label: 'Assystem', to: '/portfolio/assystem' },
-        { label: 'PKF Infuse', to: '/portfolio/pkf-infuse' },
-      ],
-    },
-    {
-      num: '03',
-      title: 'Copenhagen',
-      years: 'Next →',
-      text: 'Next stop: Denmark. Learning Danish, already fluent in the bike culture.',
-      image: '/images/copenhagen/little-mermaid.jpg',
-    },
-    {
-      num: '04',
-      title: 'Landscapes',
-      years: '2018 – 2023',
-      text: 'BA (Hons) Landscape Architecture at the University of Gloucestershire (2018 – 2021), then Graduate Landscape Architect at Randall Thorp (2022 – 2023). Led landscape design on a multi-million-pound insurance-company headquarters scheme with clients and consultant teams.',
-      image: '/images/landscape/power-forest-01-masterplan.jpg',
-    },
-  ],
+    'I am looking for a role at a strong company in Copenhagen, and I already have a place to live there. With a job offer that meets the salary needed for a Danish work visa, I can start about a month later.',
   howIWork: ['Clear communicator', 'Eye for detail', 'Team-first', 'Systems thinking', 'Driven'],
   languages: 'English, native · Danish, actively learning',
 }
@@ -91,7 +55,7 @@ export const about = {
 // Home page hero. Written in short, plain sentences for readers whose first language isn't English.
 export const home = {
   intro:
-    'I build AI tools that companies can trust and use every day. I work with Python, data and large language models. Today I am a backend Python developer working on AI, data science, full-stack apps and machine learning, both on-site with clients and on internal projects. I am moving to Copenhagen to live with my Danish fiancée, and I am eager to find a job there.',
+    'I build AI tools that companies can trust and use every day. I work with Python, data and large language models. Today I am a backend Python developer working on AI, data science, full-stack apps and machine learning, both on-site with clients and on internal projects. Next, I am looking for a role at a strong company in Copenhagen, building AI and data products. I am also marrying my Danish fiancée next year.',
   personal:
     'Outside work I train Brazilian Jiu-Jitsu, go running and play board games, and I practise my Danish every day.',
   traits: ['Disciplined', 'Driven', 'Hard-working', 'Team player'],

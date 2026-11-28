@@ -66,7 +66,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <Marquee items={['AI you can trust', 'Python and SQL', 'Relocating to Copenhagen']} speed={40} />
+      <Marquee items={['AI you can trust', 'Python and SQL', 'Open to roles in Copenhagen']} speed={40} />
 
       <div className="footer-base label">
         <span>
