@@ -11,7 +11,7 @@ import { home, profile } from '../content'
 import { entries, findEntry } from '../portfolio'
 
 // Featured on the home page, in this order
-const FEATURED = ['vr-kickboxing', 'ashlar', 'project-hack-27']
+const FEATURED = ['vr-kickboxing', 'weight-of-nations', 'ashlar', 'project-hack-27']
   .map(findEntry)
   .filter((e) => e !== undefined)
 
@@ -97,7 +97,7 @@ export default function Home({ ready }: { ready: boolean }) {
           <span className="label">Portfolio</span>
         </div>
         <SplitLines className="h-xl" stack lines={['My', <span key="k0">work</span>]} />
-        <div className="pf-grid pf-grid--home">
+        <div className="pf-grid pf-grid--home pf-grid--four">
           {FEATURED.map((e, i) => (
             <ProjectCard
               key={e.slug}

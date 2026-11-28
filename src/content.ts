@@ -121,7 +121,7 @@ export const home = {
     {
       kicker: 'Every day',
       title: 'Learning Danish',
-      text: 'I read Erik Menneskesøn with my Danish fiancée every day, and I am at level 25 on Duolingo.',
+      text: 'I read Erik Menneske Søn with my Danish fiancée every day, and I am at level 25 on Duolingo.',
       image: '/images/copenhagen/little-mermaid.jpg',
       position: '50% 45%',
     },
@@ -134,13 +134,13 @@ export const skills: { group: string; primary?: boolean; items: string[] }[] = [
     primary: true,
     items: ['PyTorch', 'TensorFlow', 'Keras', 'NLP', 'LLMs', 'Reinforcement learning', 'Prompt engineering', 'RAG', 'LangChain', 'LangGraph', 'Ollama', 'Azure AI Foundry', 'scikit-learn', 'Fine-tuning', 'Vector databases', 'MediaPipe', 'Claude Code', 'Cursor'],
   },
-  { group: 'Python & Backend', items: ['Python', 'REST APIs', 'FastAPI', 'Flask', 'Starlette', 'Django', 'Nginx'] },
+  { group: 'Python & Backend', items: ['Python', 'REST APIs', 'FastAPI', 'Flask', 'Starlette', 'Django', 'Nginx', 'Pydantic', 'pytest', 'uv'] },
   {
     group: 'Data',
-    items: ['SQL', 'Pandas', 'NumPy', 'PostgreSQL', 'SQLite', 'ETL pipelines', 'Dashboards', 'Power BI', 'Power Automate', 'Plotly JS', 'Streamlit'],
+    items: ['SQL', 'Pandas', 'NumPy', 'PostgreSQL', 'SQLite', 'ETL pipelines', 'Dashboards', 'Power BI', 'Power Automate', 'Plotly JS', 'D3', 'Data visualisation', 'Streamlit'],
   },
   { group: 'Cloud & DevOps', items: ['AWS', 'Azure', 'Docker', 'CI/CD', 'Jenkins', 'GitHub Actions', 'Terraform', 'Server deployment', 'Monitoring', 'systemd'] },
-  { group: 'Also', items: ['Testing', 'Code review', 'Documentation', 'Agile', 'Scrum', 'React', 'TypeScript', 'JavaScript', 'htmx', 'C#', 'Unity'] },
+  { group: 'Also', items: ['Testing', 'Code review', 'Documentation', 'Agile', 'Scrum', 'React', 'TypeScript', 'JavaScript', 'Vite', 'Vitest', 'Playwright', 'Zustand', 'htmx', 'C#', 'Unity'] },
 ]
 
 export const marquee = [
@@ -334,7 +334,7 @@ export const personal = {
     {
       label: 'Every day',
       title: 'Learning Danish',
-      text: 'I am actively learning Danish. Every day I read Erik Menneskesøn with my Danish fiancée, and I am at level 25 on Duolingo.',
+      text: 'I am actively learning Danish. Every day I read Erik Menneske Søn with my Danish fiancée, and I am at level 25 on Duolingo.',
     },
   ],
   cycling: {

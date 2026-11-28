@@ -26,6 +26,6 @@ export const findEntry = (slug?: string) => entries.find((e) => e.slug === slug)
 // Themed groups for personal projects, in display order
 export const THEMES = [
   { id: 'ai', label: 'AI and agents', blurb: 'Tools built with and around AI models and coding agents.' },
-  { id: 'data', label: 'Data tools and APIs', blurb: 'Turning messy data into something structured and useful.' },
+  { id: 'data', label: 'Data, visualisation and APIs', blurb: 'Turning messy data into something structured, useful and visual.' },
   { id: 'apps', label: 'Apps and websites', blurb: 'Things people use directly, on a phone or in a browser.' },
 ] as const
