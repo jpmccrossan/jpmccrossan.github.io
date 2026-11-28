@@ -57,7 +57,7 @@ export const home = {
   intro:
     'I build AI tools that companies can trust and use every day. I work with Python, data and large language models. Today I am a backend Python developer working on AI, data science, full-stack apps and machine learning: on-site with clients, on internal company projects and on my own personal projects. Next, I am looking for a role at an innovative company in Copenhagen, building AI and data products. I am also marrying my Danish fiancée next year.',
   personal:
-    'Outside work I train Brazilian Jiu-Jitsu, go running and play board games, and I practise my Danish every day.',
+    'Outside work I train Brazilian Jiu-Jitsu, go running, play board games and practise Danish daily.',
   traits: ['Disciplined', 'Driven', 'Hard-working', 'Team player'],
   // "About me" tiles under "My work"
   about: [
@@ -278,7 +278,7 @@ type Photo = { src: string; caption: string; contain?: boolean; position?: strin
 
 export const personal = {
   intro:
-    'Outside work I train Brazilian Jiu-Jitsu, go running and play board games. I am also learning Danish every day.',
+    'Outside work I train Brazilian Jiu-Jitsu, go running, play board games and practise Danish daily.',
   values: [
     {
       label: 'On the mats',
