@@ -95,9 +95,9 @@ export default {
     note: 'Live data',
     images: [
       { src: '/images/weight-of-nations/02-balance-of-power.jpg', caption: 'Balance of Power: share of the world economy' },
-      { src: '/images/weight-of-nations/03-usa-vs-china.jpg', caption: 'Head to head: the United States and China' },
+      { src: '/images/weight-of-nations/03-usa-vs-denmark.jpg', caption: 'Head to head: the United States and Denmark' },
       { src: '/images/weight-of-nations/04-net-foreign-position.jpg', caption: 'Net foreign positions: creditors and debtors' },
-      { src: '/images/weight-of-nations/06-china-threads.jpg', caption: 'Following China: who holds whose debt' },
+      { src: '/images/weight-of-nations/06-denmark-threads.jpg', caption: 'Following Denmark: whose debt it holds, and who holds its debt' },
       { src: '/images/weight-of-nations/07-globe.jpg', caption: 'The world economy on a globe' },
       { src: '/images/weight-of-nations/09-method.jpg', caption: 'The method page: every choice explained' },
       { src: '/images/weight-of-nations/08-1990-vs-2022.jpg', caption: '1990 and 2022, side by side' },
