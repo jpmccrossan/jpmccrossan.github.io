@@ -43,9 +43,9 @@ export const about = {
   ],
   // Short versions for the Portfolio profile, in plain English
   summary:
-    'I am a backend Python developer working across AI engineering, data science, full-stack apps and machine learning, in forward-deployed roles and on internal projects.',
+    'I am a backend Python developer working across AI engineering, data science, full-stack apps and machine learning: on-site with clients, on internal company projects and on my own personal projects.',
   availability:
-    'I am looking for a role at a strong company in Copenhagen, and I already have a place to live there. With a job offer that meets the salary needed for a Danish work visa, I can start about a month later.',
+    'I am looking for a role at an innovative company in Copenhagen, and I already have a place to live there. With a job offer that meets the salary needed for a Danish work visa, I can start about a month later.',
   howIWork: ['Clear communicator', 'Eye for detail', 'Team-first', 'Systems thinking', 'Driven'],
   languages: 'English, native · Danish, actively learning',
 }
@@ -55,7 +55,7 @@ export const about = {
 // Home page hero. Written in short, plain sentences for readers whose first language isn't English.
 export const home = {
   intro:
-    'I build AI tools that companies can trust and use every day. I work with Python, data and large language models. Today I am a backend Python developer working on AI, data science, full-stack apps and machine learning, both on-site with clients and on internal projects. Next, I am looking for a role at a strong company in Copenhagen, building AI and data products. I am also marrying my Danish fiancée next year.',
+    'I build AI tools that companies can trust and use every day. I work with Python, data and large language models. Today I am a backend Python developer working on AI, data science, full-stack apps and machine learning: on-site with clients, on internal company projects and on my own personal projects. Next, I am looking for a role at an innovative company in Copenhagen, building AI and data products. I am also marrying my Danish fiancée next year.',
   personal:
     'Outside work I train Brazilian Jiu-Jitsu, go running and play board games, and I practise my Danish every day.',
   traits: ['Disciplined', 'Driven', 'Hard-working', 'Team player'],
