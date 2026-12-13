@@ -92,7 +92,22 @@ export default function About() {
         lines={['Outside work']}
       />
 
-      {/* What makes me */}
+      {/* Personality */}
+      <section className="wrap" style={{ paddingBottom: 'clamp(80px, 14vh, 180px)' }}>
+        <div className="section-head">
+          <span className="label">Personality</span>
+        </div>
+        <SplitLines className="h-xl" lines={[personal.personality.title]} />
+        <div className="story">
+          {personal.personality.text.map((p, i) => (
+            <FadeUp key={i} delay={i * 0.06}>
+              <p className={i === 0 ? 'lead' : 'dim'}>{p}</p>
+            </FadeUp>
+          ))}
+        </div>
+      </section>
+
+      {/* What I enjoy */}
       <section className="wrap section" style={{ paddingTop: 0 }}>
         <div className="section-head">
           <span className="label">What I enjoy</span>

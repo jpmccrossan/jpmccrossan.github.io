@@ -277,6 +277,14 @@ export const research = {
 type Photo = { src: string; caption: string; contain?: boolean; position?: string }
 
 export const personal = {
+  personality: {
+    title: 'Who I am',
+    text: [
+      "I'm curious, focused and direct, and I bring a lot of energy to whatever I'm working on. When something interests me I go deep and ask a lot of questions, because I want to properly understand it.",
+      "I love a real conversation. Ask me about technology, history, philosophy or psychology and I'll happily go for hours. I care about respect and doing what's right, including when the easy option is right there. I go out of my way for people and I'm there when it matters. When things go wrong I stay calm, work out why it broke, and plan how we fix it.",
+      "What you see is what you get. I'm genuine and open, I care about the people I work with, and I want to be part of a team that succeeds together.",
+    ],
+  },
   intro:
     'Outside work I train Brazilian Jiu-Jitsu, go running, play board games and practise Danish daily.',
   values: [
